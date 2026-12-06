@@ -1,3 +1,8 @@
+> **📚 Teaching Material — Duoc UC (Archived)**  
+> Advanced Java / Spring Batch configuration example created by **Ana Villagrán Ibarra** for enterprise backend courses. Kept public and archived.
+
+---
+
 # Proyecto Spring Batch - Configuraciones avanzadas de Spring batch
 Este proyecto es una solución de procesamiento de datos con Spring Batch para transformar archivos CSV de ventas en informes consolidados. Utiliza un flujo de lectura, validación y transformación de datos para procesar cada venta, generando un archivo de salida con totales por producto y un archivo de errores con registros que no cumplen los criterios. La configuración de tolerancia a fallos y la ejecución en paralelo permiten un procesamiento eficiente de grandes volúmenes de datos, asegurando precisión y reportando errores en cada ejecución.
 
